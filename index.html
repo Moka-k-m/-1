@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مكتبتي الخاصة</title>
+  <link rel="shortcut icon" href="/Screenshot 2025-08-05 201830.png" type="image/x-icon">
+  <link href="./css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body >
+
+  <div class="custom-header-banner container mt-4">
+  <div class="banner-box px-4 py-3 rounded-4">
+    <h1 class="banner-title"> مكتبتي الخاصة</h1>
+    <p class="banner-subtitle">أضف كتبك، اقتني مجموعتك، وابدأ رحلتك القرائية </p>
+  </div>
+</div>
+
+
+  <div class="container py-5">
+    <h2 class="mb-4 text-center"> أضف كتاب جديد</h2>
+
+    <form id="bookForm" class="mb-5">
+      <div class="mb-3">
+        <label class="form-label">العنوان</label>
+        <input type="text" id="bookTitle" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">الوصف</label>
+        <textarea id="bookDescription" class="form-control" rows="3" required></textarea>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">رابط القراءة</label>
+        <input type="url" id="bookLink" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">اختر صورة</label>
+        <input type="file" id="bookImage" class="form-control" accept="image/*" required>
+      </div>
+      <button type="submit" class="btn btn-primary">➕ إضافة كتاب</button>
+    </form>
+
+    <div class="row" id="bookList"></div>
+  </div>
+
+  <footer class="text-center text-white mt-5 footer-custom">
+  <div class="container p-4">
+    <p class="mb-0"> موقع مكتبتي - تصميم  بواسطة محمد © 2025</p>
+    <small class="text-muted" >اقرأ، استمتع ، في اي وقت</small>
+  </div>
+</footer>
+
+  <script src="./java script/javascript.js"></script>
+</body>
+</html>
+
